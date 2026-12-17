@@ -27,7 +27,7 @@ go build ./... && go vet ./...
 - Clean code and SOLID: one responsibility per function/class/module, depend on abstractions,
   extend instead of editing callers, small interfaces. Clear names over comments. No dead code,
   commented-out blocks or copy-paste: extract shared logic.
-- **100 lines max per file.** Every source file you create or change stays within 100 lines.
+- **200 lines max per file.** Every source file you create or change stays within 200 lines.
   If a file you touch is already longer, do not make it longer: split it by responsibility as
   part of your change. Exempt: generated code, lockfiles, translation catalogs, migrations,
   data/fixtures and snapshots. The repo's own lint and size checks must still pass.
