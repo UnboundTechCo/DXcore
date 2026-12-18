@@ -59,6 +59,9 @@ go build ./... && go vet ./...
    themselves.
 5. If a check fails or cannot run, do not merge: push the branch, open a PR into `dev`, report
    the blocker.
+6. Feature branches you create are yours to finish: when the work is done, merge them into
+   `dev`, delete them locally and on origin, and clean up the environment (worktrees, temp
+   files, processes you started, debug code). Never leave a branch of yours behind.
 
 ## Product and mission
 
