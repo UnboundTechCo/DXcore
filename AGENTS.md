@@ -50,12 +50,15 @@ go build ./... && go vet ./...
 - When you change an existing formal string, make it informal. Don't bulk-rewrite untouched
   strings unless asked. Never leave a key missing in `fa`.
 
-**Git flow** (production branch: `main`)
-1. Branch from an up-to-date `main`: `feat/…`, `fix/…`, `chore/…`, `docs/…`.
+**Git flow** (this repo: `dev`, never `main`)
+1. Branch from an up-to-date `dev`: `feat/…`, `fix/…`, `chore/…`, `docs/…`.
 2. Before merging run build, lint, type-check and tests (see Commands). All must pass.
-3. When green, merge into `main`, push, then clean up: delete the branch locally and on
+3. When green, merge into `dev`, push, then clean up: delete the branch locally and on
    origin, remove worktrees, temp files and debug code.
-4. If a check fails or cannot run, do not merge: push the branch, open a PR, report the blocker.
+4. Never push or merge into `main`: it is the production branch. Maintainers promote `dev`
+   themselves.
+5. If a check fails or cannot run, do not merge: push the branch, open a PR into `dev`, report
+   the blocker.
 
 ## Product and mission
 
