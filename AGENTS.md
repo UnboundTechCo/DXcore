@@ -51,14 +51,16 @@ go build ./... && go vet ./...
   strings unless asked. Never leave a key missing in `fa`.
 
 **Git flow** (this repo: `dev`, never `main`)
-1. Branch from an up-to-date `dev`: `feat/…`, `fix/…`, `chore/…`, `docs/…`.
-2. Before merging run build, lint, type-check and tests (see Commands). All must pass.
-3. When green, merge into `dev`, push, then clean up: delete the branch locally and on
-   origin, remove worktrees, temp files and debug code.
+1. Work directly on an up-to-date `dev`. Do not create feature branches: commit small, focused
+   changes to `dev` itself. Branch only when the owner asks for it or rule 5 applies, with one
+   branch per task at most; if the task already has a branch, continue on it.
+2. Before pushing run build, lint, type-check and tests (see Commands). All must pass.
+3. When green, pull `dev` again (`git pull --rebase`), push, then clean up: remove worktrees,
+   temp files and debug code. If the pull brought in changes, repeat the checks first.
 4. Never push or merge into `main`: it is the production branch. Maintainers promote `dev`
    themselves.
-5. If a check fails or cannot run, do not merge: push the branch, open a PR into `dev`, report
-   the blocker.
+5. If a check fails or cannot run, do not push to `dev`: push the work to one branch, open a PR
+   into `dev`, report the blocker.
 6. Feature branches you create are yours to finish: when the work is done, merge them into
    `dev`, delete them locally and on origin, and clean up the environment (worktrees, temp
    files, processes you started, debug code). Never leave a branch of yours behind.
