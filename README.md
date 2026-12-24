@@ -115,7 +115,6 @@ For audit requests, security reports, or inquiries about controlled DXcore acces
 This project uses the following third-party components:
 
 - [Xray](https://github.com/XTLS/Xray-core): Licensed under terms specified by its authors. Please refer to the official repository for full license details.
-- [Vwarp](https://github.com/voidr3aper-anon/Vwarp): Licensed under terms specified by its authors. Please refer to the official repository for full license details.
 - [Psiphon](https://github.com/Psiphon-Labs/psiphon-tunnel-core): Licensed under terms specified by its authors. Please refer to the official repository for full license details.
 - [Outline](https://github.com/Jigsaw-Code/outline-sdk): Licensed under terms specified by its authors. Please refer to the official repository for full license details.
 
